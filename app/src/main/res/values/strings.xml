@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QR Attendance System</string>
+    
+    <!-- Login Activity -->
+    <string name="email_hint">Email</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="signup_button">Sign Up</string>
+    <string name="remember_me">Remember Me</string>
+    <string name="error_email_required">Email is required</string>
+    <string name="error_password_required">Password is required</string>
+    <string name="error_invalid_email">Invalid email address</string>
+    
+    <!-- Dashboard -->
+    <string name="dashboard_title">Dashboard</string>
+    <string name="total_students">Total Students</string>
+    <string name="present_today">Present Today</string>
+    <string name="absent_today">Absent Today</string>
+    <string name="late_today">Late Today</string>
+    <string name="logout">Logout</string>
+    
+    <!-- Attendance Status -->
+    <string name="status_present">Present</string>
+    <string name="status_absent">Absent</string>
+    <string name="status_late">Late</string>
+    <string name="status_all">All</string>
+    
+    <!-- Button Labels -->
+    <string name="add_student">Add Student</string>
+    <string name="generate_qr">Generate QR</string>
+    <string name="filter">Filter</string>
+    <string name="export">Export</string>
+    <string name="generate">Generate</string>
+    <string name="scan">Scan</string>
+    <string name="mark_present">Mark Present</string>
+    <string name="mark_absent">Mark Absent</string>
+    <string name="mark_late">Mark Late</string>
+    
+    <!-- Student Module -->
+    <string name="student_registration_title">Student Registration</string>
+    <string name="student_registration_subtitle">Register a new student in the system</string>
+    <string name="student_qr_title">Student QR Code</string>
+    <string name="student_qr_subtitle">Present this QR code for attendance scanning</string>
+    <string name="student_profile_title">Student Profile</string>
+    <string name="attendance_history_title">Attendance History</string>
+    
+    <!-- Student Registration Fields -->
+    <string name="student_id_hint">Student ID</string>
+    <string name="first_name_hint">First Name</string>
+    <string name="last_name_hint">Last Name</string>
+    <string name="grade_level_hint">Grade Level (e.g., Grade 10)</string>
+    <string name="section_hint">Section</string>
+    <string name="address_hint">Address</string>
+    <string name="parent_name_hint">Parent Full Name</string>
+    <string name="parent_contact_hint">Parent Contact (e.g., 09123456789)</string>
+    <string name="parent_email_hint">Parent Email (optional)</string>
+    <string name="register_student_button">Register Student</string>
+    
+    <!-- Student Info Labels -->
+    <string name="student_information">Student Information</string>
+    <string name="parent_guardian_information">Parent / Guardian Information</string>
+    <string name="attendance_statistics">Attendance Statistics</string>
+    <string name="student_details">Student Details</string>
+    
+    <!-- QR Actions -->
+    <string name="download_qr">Download QR Code</string>
+    <string name="share_qr">Share QR Code</string>
+    <string name="regenerate_qr">Regenerate QR Code</string>
+    <string name="show_qr">Show QR Code</string>
+    <string name="view_attendance_history">View Attendance History</string>
+    
+    <!-- Validation Messages -->
+    <string name="error_student_id_required">Student ID is required</string>
+    <string name="error_first_name_required">First name is required</string>
+    <string name="error_last_name_required">Last name is required</string>
+    <string name="error_grade_level_required">Grade level is required</string>
+    <string name="error_section_required">Section is required</string>
+    <string name="error_duplicate_student_id">Student ID already exists</string>
+    <string name="error_invalid_phone">Invalid phone number. Use format: 09XXXXXXXXX</string>
+    <string name="success_student_registered">Student registered successfully!</string>
+    <string name="success_attendance_marked">Attendance marked successfully</string>
+    <string name="error_duplicate_attendance">Attendance already marked for today</string>
+    <string name="no_records_found">No attendance records found</string>
+    
+    <!-- Dashboard -->
+    <string name="student_management">Student Management</string>
+    <string name="qr_generator">QR Generator</string>
+</resources>

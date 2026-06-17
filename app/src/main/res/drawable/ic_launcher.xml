@@ -1,0 +1,28 @@
+<!-- Legacy launcher icon - redirects to logo drawable -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Green background -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z" />
+
+    <!-- White circle -->
+    <path
+        android:fillColor="@color/white"
+        android:pathData="M54,54 m-20,0 a20,20 0,1 1,40 0 a20,20 0,1 1,-40 0" />
+
+    <!-- QR code representation -->
+    <path
+        android:fillColor="@color/primary"
+        android:pathData="M54,54 m-15,0 a15,15 0,1 1,30 0 a15,15 0,1 1,-30 0" />
+
+    <!-- Accent stripe -->
+    <path
+        android:fillColor="@color/accent"
+        android:pathData="M0,78 L36,54 L40,58 L4,82 Z" />
+
+</vector>

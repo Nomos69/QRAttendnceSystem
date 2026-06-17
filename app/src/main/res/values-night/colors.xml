@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Colors - Dark Mode -->
+    <color name="primary">#00916E</color>
+    <color name="primary_dark">#007A5C</color>
+    <color name="primary_container">#006B50</color>
+    <color name="primary_container_dark">#004F3A</color>
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="accent">#FFCF00</color>
+    <color name="warning">#EF6123</color>
+    <color name="error">#FA003F</color>
+
+    <!-- Text Colors - Dark Mode -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#D0D0D0</color>
+    <color name="text_on_primary">#FFFFFF</color>
+    <color name="text_on_background">#FFFFFF</color>
+    <color name="text_on_surface">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="status_present">#00916E</color>
+    <color name="status_late">#FFCF00</color>
+    <color name="status_absent">#FA003F</color>
+    <color name="status_warning">#EF6123</color>
+
+    <!-- Utility Colors - Dark Mode -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="divider">#333333</color>
+    <color name="card_stroke">#33FFFFFF</color>
+    <color name="ripple">#33FFFFFF</color>
+    <color name="scrim">#80000000</color>
+
+    <!-- Dashboard Card Colors - Dark Mode -->
+    <color name="card_total">#00916E</color>
+    <color name="card_present">#00A87E</color>
+    <color name="card_late">#FFCF00</color>
+    <color name="card_absent">#FA003F</color>
+
+    <!-- Transparent Variants - Dark Mode -->
+    <color name="primary_transparent">#3300916E</color>
+    <color name="accent_transparent">#33FFCF00</color>
+    <color name="error_transparent">#33FA003F</color>
+</resources>

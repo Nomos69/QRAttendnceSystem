@@ -1,0 +1,39 @@
+* text=auto
+
+# Git
+.git* text
+.gitignore text
+.gitattributes text
+
+# Documents
+*.md text
+*.txt text
+README text
+LICENSE text
+
+# Gradle
+*.gradle text
+gradlew text eol=lf
+gradlew.bat text eol=crlf
+gradle.properties text
+gradle-wrapper.properties text
+
+# Java
+*.java text
+*.properties text
+*.xml text
+
+# Binary
+*.apk binary
+*.dex binary
+*.class binary
+*.jar binary
+*.gradle/wrapper/gradle-wrapper.jar binary
+
+# Build
+build/ export-ignore
+.gradle/ export-ignore
+.idea/ export-ignore
+
+# Other
+.DS_Store export-ignore

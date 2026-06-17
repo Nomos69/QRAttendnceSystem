@@ -1,0 +1,51 @@
+# Gradle
+.gradle
+/build/
+/gradle/
+gradlew
+gradlew.bat
+
+# AndroidStudio
+.idea/
+*.iml
+*.apk
+*.ap_
+*.dex
+*.class
+
+# Output
+/app/build/
+build/
+*.build
+
+# Local
+local.properties
+
+# Firebase
+google-services.json
+
+# System
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.classpath
+.project
+.settings/
+
+# IDE
+.vscode/
+.metadata
+*.orig
+
+# Secrets
+secrets.xml
+keys/
+
+# Test
+.coverage/
+coverage.xml
+
+# Distribution
+.distribution/

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode inherits from base theme with DayNight qualifier -->
+    <!-- Override specific dark theme attributes here if needed -->
+</resources>

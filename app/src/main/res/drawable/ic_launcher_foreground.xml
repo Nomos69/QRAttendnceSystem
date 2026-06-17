@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Green rounded background -->
+    <path
+        android:fillColor="#00916E"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z" />
+
+    <!-- Yellow accent stripe (diagonal) -->
+    <path
+        android:fillColor="#FFCF00"
+        android:pathData="M0,80 L38,56 L42,60 L4,84 Z" />
+    <path
+        android:fillColor="#99FFCF00"
+        android:pathData="M0,84 L42,60 L46,64 L8,88 Z" />
+
+    <!-- People icon - top left -->
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M22,24 C22,21.8 23.8,20 26,20 C28.2,20 30,21.8 30,24 C30,26.2 28.2,28 26,28 C23.8,28 22,26.2 22,24 Z" />
+    <path
+        android:fillColor="#80FFFFFF"
+        android:pathData="M18,32 C18,28.7 20.7,26 24,26 L28,26 C31.3,26 34,28.7 34,32 L34,34 L18,34 Z" />
+    <path
+        android:fillColor="#60FFFFFF"
+        android:pathData="M32,22 C32,20.3 33.3,19 35,19 C36.7,19 38,20.3 38,22 C38,23.7 36.7,25 35,25 C33.3,25 32,23.7 32,22 Z" />
+    <path
+        android:fillColor="#60FFFFFF"
+        android:pathData="M30,29 C30,26.8 31.8,25 34,25 L37,25 C39.2,25 41,26.8 41,29 L41,31 L30,31 Z" />
+
+    <!-- Calendar icon - top right -->
+    <path
+        android:fillColor="#60FFFFFF"
+        android:pathData="M78,20 L78,18 L76,18 L76,16 L80,16 L80,18 L84,18 L84,20 L78,20 Z" />
+    <path
+        android:fillColor="#60FFFFFF"
+        android:pathData="M76,22 L86,22 L86,32 L76,32 Z" />
+
+    <!-- White QR code scanning frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,32 Q30,28 34,28 L74,28 Q78,28 78,32 L78,68 Q78,72 74,72 L34,72 Q30,72 30,68 Z" />
+
+    <!-- Top-left corner bracket -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,36 L34,32 L40,32"
+        android:strokeColor="#00916E"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Top-right corner bracket -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M68,32 L74,32 L74,38"
+        android:strokeColor="#00916E"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom-left corner bracket -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M34,64 L34,68 L40,68"
+        android:strokeColor="#00916E"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Bottom-right corner bracket -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:pathData="M68,68 L74,68 L74,62"
+        android:strokeColor="#00916E"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- QR Code pattern - top-left finder -->
+    <path android:fillColor="#000000" android:pathData="M38,36 L44,36 L44,38 L40,38 L40,42 L38,42 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M39,37 L43,37 L43,41 L39,41 Z" />
+    <path android:fillColor="#000000" android:pathData="M40,38 L42,38 L42,40 L40,40 Z" />
+
+    <!-- QR Code pattern - top-right finder -->
+    <path android:fillColor="#000000" android:pathData="M64,36 L70,36 L70,42 L68,42 L68,38 L64,38 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M65,37 L69,37 L69,41 L65,41 Z" />
+    <path android:fillColor="#000000" android:pathData="M66,38 L68,38 L68,40 L66,40 Z" />
+
+    <!-- QR Code pattern - bottom-left finder -->
+    <path android:fillColor="#000000" android:pathData="M38,58 L40,58 L40,54 L44,54 L44,58 L44,60 L38,60 Z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M39,55 L43,55 L43,59 L39,59 Z" />
+    <path android:fillColor="#000000" android:pathData="M40,56 L42,56 L42,58 L40,58 Z" />
+
+    <!-- QR Code data modules -->
+    <path android:fillColor="#000000" android:pathData="M46,36 L48,36 L48,38 L46,38 Z" />
+    <path android:fillColor="#000000" android:pathData="M50,36 L52,36 L52,38 L50,38 Z" />
+    <path android:fillColor="#000000" android:pathData="M54,36 L56,36 L56,38 L54,38 Z" />
+    <path android:fillColor="#000000" android:pathData="M58,36 L60,36 L60,38 L58,38 Z" />
+    <path android:fillColor="#000000" android:pathData="M62,36 L64,36 L64,38 L62,38 Z" />
+
+    <path android:fillColor="#000000" android:pathData="M36,40 L38,40 L38,42 L36,42 Z" />
+    <path android:fillColor="#000000" android:pathData="M46,40 L48,40 L48,42 L46,42 Z" />
+    <path android:fillColor="#000000" android:pathData="M52,40 L54,40 L54,42 L52,42 Z" />
+    <path android:fillColor="#000000" android:pathData="M58,40 L60,40 L60,42 L58,42 Z" />
+    <path android:fillColor="#000000" android:pathData="M64,40 L66,40 L66,42 L64,42 Z" />
+    <path android:fillColor="#000000" android:pathData="M68,40 L70,40 L70,42 L68,42 Z" />
+
+    <!-- QR Code middle rows -->
+    <path android:fillColor="#000000" android:pathData="M36,44 L38,44 L38,46 L36,46 Z" />
+    <path android:fillColor="#000000" android:pathData="M40,44 L42,44 L42,46 L40,46 Z" />
+    <path android:fillColor="#000000" android:pathData="M46,44 L48,44 L48,46 L46,46 Z" />
+    <path android:fillColor="#000000" android:pathData="M54,44 L56,44 L56,46 L54,46 Z" />
+    <path android:fillColor="#000000" android:pathData="M60,44 L62,44 L62,46 L60,46 Z" />
+    <path android:fillColor="#000000" android:pathData="M66,44 L68,44 L68,46 L66,46 Z" />
+
+    <path android:fillColor="#000000" android:pathData="M38,48 L40,48 L40,50 L38,50 Z" />
+    <path android:fillColor="#000000" android:pathData="M44,48 L46,48 L46,50 L44,50 Z" />
+    <path android:fillColor="#000000" android:pathData="M50,48 L52,48 L52,50 L50,50 Z" />
+    <path android:fillColor="#000000" android:pathData="M56,48 L58,48 L58,50 L56,50 Z" />
+    <path android:fillColor="#000000" android:pathData="M62,48 L64,48 L64,50 L62,50 Z" />
+    <path android:fillColor="#000000" android:pathData="M68,48 L70,48 L70,50 L68,50 Z" />
+
+    <path android:fillColor="#000000" android:pathData="M36,52 L38,52 L38,54 L36,54 Z" />
+    <path android:fillColor="#000000" android:pathData="M42,52 L44,52 L44,54 L42,54 Z" />
+    <path android:fillColor="#000000" android:pathData="M48,52 L50,52 L50,54 L48,54 Z" />
+    <path android:fillColor="#000000" android:pathData="M52,52 L54,52 L54,54 L52,54 Z" />
+    <path android:fillColor="#000000" android:pathData="M58,52 L60,52 L60,54 L58,54 Z" />
+    <path android:fillColor="#000000" android:pathData="M64,52 L66,52 L66,54 L64,54 Z" />
+    <path android:fillColor="#000000" android:pathData="M70,52 L72,52 L72,54 L70,54 Z" />
+
+    <path android:fillColor="#000000" android:pathData="M38,56 L40,56 L40,58 L38,58 Z" />
+    <path android:fillColor="#000000" android:pathData="M46,56 L48,56 L48,58 L46,58 Z" />
+    <path android:fillColor="#000000" android:pathData="M52,56 L54,56 L54,58 L52,58 Z" />
+    <path android:fillColor="#000000" android:pathData="M58,56 L60,56 L60,58 L58,58 Z" />
+    <path android:fillColor="#000000" android:pathData="M64,56 L66,56 L66,58 L64,58 Z" />
+
+    <!-- QR Code bottom rows -->
+    <path android:fillColor="#000000" android:pathData="M46,60 L48,60 L48,62 L46,62 Z" />
+    <path android:fillColor="#000000" android:pathData="M52,60 L54,60 L54,62 L52,62 Z" />
+    <path android:fillColor="#000000" android:pathData="M58,60 L60,60 L60,62 L58,62 Z" />
+    <path android:fillColor="#000000" android:pathData="M66,60 L68,60 L68,62 L66,62 Z" />
+    <path android:fillColor="#000000" android:pathData="M70,60 L72,60 L72,62 L70,62 Z" />
+
+    <path android:fillColor="#000000" android:pathData="M46,64 L48,64 L48,66 L46,66 Z" />
+    <path android:fillColor="#000000" android:pathData="M50,64 L52,64 L52,66 L50,66 Z" />
+    <path android:fillColor="#000000" android:pathData="M56,64 L58,64 L58,66 L56,66 Z" />
+    <path android:fillColor="#000000" android:pathData="M62,64 L64,64 L64,66 L62,66 Z" />
+    <path android:fillColor="#000000" android:pathData="M68,64 L70,64 L70,66 L68,66 Z" />
+
+    <path android:fillColor="#000000" android:pathData="M48,68 L50,68 L50,70 L48,70 Z" />
+    <path android:fillColor="#000000" android:pathData="M54,68 L56,68 L56,70 L54,70 Z" />
+    <path android:fillColor="#000000" android:pathData="M60,68 L62,68 L62,70 L60,70 Z" />
+    <path android:fillColor="#000000" android:pathData="M66,68 L68,68 L68,70 L66,70 Z" />
+
+    <!-- Attendance badge at bottom center -->
+    <path
+        android:fillColor="#00916E"
+        android:pathData="M50,78 Q50,74 54,74 L58,74 Q62,74 62,78 L62,82 Q62,86 58,86 L54,86 Q50,86 50,82 Z" />
+    <!-- White circle inside badge -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M56,78 m-3.5,0 a3.5,3.5 0,1 1,7 0 a3.5,3.5 0,1 1,-7 0" />
+    <!-- Person silhouette in badge -->
+    <path
+        android:fillColor="#00916E"
+        android:pathData="M56,76.5 C56.8,76.5 57.5,77.2 57.5,78 C57.5,78.8 56.8,79.5 56,79.5 C55.2,79.5 54.5,78.8 54.5,78 C54.5,77.2 55.2,76.5 56,76.5 Z" />
+    <path
+        android:fillColor="#00916E"
+        android:pathData="M54,80.5 C54,79.7 54.9,79 56,79 C57.1,79 58,79.7 58,80.5 L58,81 L54,81 Z" />
+
+</vector>

@@ -1,0 +1,17 @@
+# This file is intentionally gitignored.
+# You may obtain the actual SDK location by running the Android SDK Manager or manually creating a local.properties file.
+# The following is a sample local.properties file with the most common settings specified.
+
+# Location of the Android SDK. This is only used by Gradle builds.
+# For example:
+# sdk.dir=/Users/USERNAME/Library/Android/sdk
+# or
+# sdk.dir=/home/USERNAME/Android/sdk
+
+sdk.dir=/path/to/your/Android/Sdk
+
+# For Firebase configuration:
+# 1. Download your google-services.json from Firebase Console
+# 2. Place it in app/ directory
+
+# buildToolsVersion=35.0.0

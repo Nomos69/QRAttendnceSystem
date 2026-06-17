@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- MaterialToolbar -->
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/primary"
+            app:title="@string/student_qr_title"
+            app:titleTextColor="@color/text_on_primary"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationContentDescription="Back"
+            app:elevation="4dp" />
+
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:gravity="center_horizontal">
+
+                <!-- Subtitle -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/student_qr_subtitle"
+                    style="@style/BodyStyle"
+                    android:gravity="center"
+                    android:layout_marginBottom="24dp" />
+
+                <!-- QR Code Card -->
+                <com.google.android.material.card.MaterialCardView
+                    android:layout_width="280dp"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="24dp"
+                    app:cardElevation="8dp"
+                    app:cardBackgroundColor="@color/surface"
+                    android:layout_marginBottom="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:gravity="center"
+                        android:padding="24dp">
+
+                        <!-- Student Name -->
+                        <TextView
+                            android:id="@+id/studentNameDisplay"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="20sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/text_primary"
+                            android:gravity="center"
+                            android:fontFamily="sans-serif-medium"
+                            android:layout_marginBottom="4dp" />
+
+                        <!-- Student ID -->
+                        <TextView
+                            android:id="@+id/studentIdDisplay"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="14sp"
+                            android:textColor="@color/text_secondary"
+                            android:gravity="center"
+                            android:layout_marginBottom="24dp" />
+
+                        <!-- QR Code Image -->
+                        <ImageView
+                            android:id="@+id/qrCodeImageView"
+                            android:layout_width="250dp"
+                            android:layout_height="250dp"
+                            android:scaleType="fitCenter"
+                            android:background="@color/surface"
+                            android:padding="8dp"
+                            android:layout_marginBottom="16dp" />
+
+                        <!-- QR Value Text -->
+                        <TextView
+                            android:id="@+id/qrValueText"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="11sp"
+                            android:textColor="@color/text_secondary"
+                            android:gravity="center"
+                            android:padding="8dp"
+                            android:background="@color/background"
+                            android:layout_marginBottom="8dp" />
+
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Action Buttons -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp">
+
+                    <!-- Download Button -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/downloadQRButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:text="@string/download_qr"
+                        style="@style/PrimaryButtonStyle"
+                        app:icon="@drawable/ic_download"
+                        app:iconGravity="textStart"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Share Button -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/shareQRButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:text="@string/share_qr"
+                        style="@style/SecondaryButtonStyle"
+                        app:icon="@drawable/ic_share"
+                        app:iconGravity="textStart"
+                        android:layout_marginBottom="12dp" />
+
+                    <!-- Regenerate Button -->
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/regenerateQRButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="52dp"
+                        android:text="@string/regenerate_qr"
+                        style="@style/WarningButtonStyle"
+                        app:icon="@drawable/ic_qr_code"
+                        app:iconGravity="textStart"
+                        android:layout_marginBottom="24dp"
+                        android:visibility="gone" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </ScrollView>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

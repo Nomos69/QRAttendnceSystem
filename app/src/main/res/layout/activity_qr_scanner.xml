@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <!-- MaterialToolbar -->
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@color/primary"
+            app:title="QR Code Scanner"
+            app:titleTextColor="@color/text_on_primary"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationContentDescription="Back"
+            app:elevation="4dp" />
+
+        <!-- Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Scanned Student Info -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="@color/surface">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/scanStatusIcon"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:src="@drawable/ic_qr_scanner"
+                        android:layout_marginBottom="8dp"
+                        android:importantForAccessibility="no"
+                        android:layout_gravity="center"
+                        app:tint="@color/primary" />
+
+                    <TextView
+                        android:id="@+id/scannedStudentText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="No student scanned"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/text_primary"
+                        android:gravity="center"
+                        android:fontFamily="sans-serif-medium"
+                        android:layout_marginBottom="4dp" />
+
+                    <TextView
+                        android:id="@+id/scanStatusText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ready to scan"
+                        android:textSize="14sp"
+                        android:textColor="@color/text_secondary"
+                        android:gravity="center" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Scan Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/scanButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Start QR Scanner"
+                style="@style/PrimaryButtonStyle"
+                app:icon="@drawable/ic_qr_scanner"
+                app:iconGravity="textStart"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Divider -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/divider"
+                android:layout_marginBottom="24dp" />
+
+            <!-- Mark Attendance Title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Mark Attendance"
+                style="@style/SubheadingStyle"
+                android:layout_marginBottom="16dp" />
+
+            <!-- Attendance Status Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <!-- Mark Present Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/markPresentButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="@string/mark_present"
+                    android:textSize="15sp"
+                    style="@style/PrimaryButtonStyle"
+                    app:icon="@drawable/ic_check_circle"
+                    app:iconGravity="textStart"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Mark Late Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/markLateButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="@string/mark_late"
+                    android:textSize="15sp"
+                    style="@style/WarningButtonStyle"
+                    app:icon="@drawable/ic_schedule"
+                    app:iconGravity="textStart"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Mark Absent Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/markAbsentButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="@string/mark_absent"
+                    android:textSize="15sp"
+                    style="@style/DangerButtonStyle"
+                    app:icon="@drawable/ic_cancel"
+                    app:iconGravity="textStart" />
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
